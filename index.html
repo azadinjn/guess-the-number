@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .rules{
+            border: 1px solid rgb(0, 0, 0);
+            width: 50%;
+        }
+        .rules ol{
+           list-style: none;
+            text-align: end;
+            padding: 20px 30px;
+        }
+        .rules ol li{
+            font-size: 18px;
+            margin: 20px;
+            font-family: monospace;
+            color: rgb(0, 0, 0);
+        }
+        #test_box{
+            width: 50%;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        #check_btn{
+            color: white;
+            background-color: gray;
+            padding: 10px;
+            border-radius: 15px;
+            border: none;
+            width: 200px;
+        }
+        input{
+            text-align: center;
+            height: 30px;
+            width: 250px;
+            padding: 10px;
+            font-size: 19px;
+            border-radius: 10px;
+            border: 1px solid rgb(0, 0, 0);
+        }
+        h2{
+            color: rgb(255, 0, 0);
+        }
+        h1{
+            text-transform: uppercase;
+            color: rgb(0, 17, 255);
+        }
+        span{
+            color:red;
+            font-size: 17px;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        button{
+            background-color: rgb(0, 255, 34);
+            padding: 10px;
+            border-radius: 15px;
+            border: none;
+            width: 200px;
+            height: 45px;
+            font-size: 20px;
+            text-transform: uppercase;
+
+        }
+        a{
+            text-decoration: none;
+            text-transform: uppercase;
+            color: rgb(0, 0, 0);
+            font-weight: bold;
+        }
+/* ::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::: */
+        .game{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid black;
+            
+        }
+        #test_box{
+            font-size: 17px;
+            text-align: center;
+        }
+        #player1_zone{
+            min-height: 400px;
+            width: 400px;
+            border-right: 1px solid rgb(0, 0, 0);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+        #player2_zone{
+            min-height: 400px;
+            width: 400px;
+            border-left: 1px solid black;
+            padding: 20px;
+            text-align: center;
+        }
+        #player2_gs,#player1_gs{
+            border: 1px solid black;
+            text-align: center;
+            background-color: rgb(255, 255, 255);
+            font-size: 20px;
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+            border-radius: 15px;
+            outline: none;
+        }
+        #player1_gs{
+            border: 2px solid lawngreen;
+        }
+        
+        #player2_results,#player1_results{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        ul{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center; 
+            width: 100%;
+            list-style: none;
+            padding-right: 40px;
+        }
+        ul li{
+            padding:15px 20px;
+            border-radius: 10px;
+            border: 1px solid black;
+            text-align: center;
+            color:rgb(0, 0, 0);
+            font-size: 20px;
+            font-family: fantasy;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="rules">
+        <ol>
+            <h2>القواعد</h2>
+            <li>يجب ان يتكون الرقم من 4 ارقام -</li>
+            <li>لا يجب ان يكون الرقم متكرر -</li>
+            <li>مثال لرقم صحيح : 3756 او 4982 الخ -</li>
+        </ol>
+    </div>
+    <div id="test_box">
+        <input type="number" id="player2" placeholder="PLAYER 2">
+        <input type="number" id="player1" placeholder="PLAYER 1" >
+        <button onclick="check()" id="check_btn"> check </button>
+        <button id="start" onclick="game()">start the game</button>
+    </div>
+
+<script src="GameScript.js"></script>
+</body>
+</html>
